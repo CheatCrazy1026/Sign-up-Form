@@ -1,0 +1,185 @@
+@import url(https://db.onlinewebfonts.com/c/7d460b18433753a097e5bc2bad7c8dd9?family=Norse+Bold);   
+
+* {
+
+    margin: 0px;
+    padding: 0px;
+
+    box-sizing: border-box;
+}
+
+
+:root {
+
+    --main-color: red;
+}
+
+html,
+body,
+main {
+
+    height: 100%;
+}
+
+body { 
+    
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+main {
+
+    display: flex;
+}
+
+.left-container {
+    flex-shrink: 1;
+    
+    height: 100%;
+    width: 500px;
+
+    color: white;
+
+    position: fixed;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background-image: url('./images/Background/photo-1585202900225-6d3ac20a6962.avif');
+}
+
+.logo-container {
+    
+    margin-top: 200px;
+    padding: 10px 10px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+
+    background-color: rgba(0, 0, 0, 0.493);
+}
+
+.logo-container .heading {
+
+    font-family: 'Norse Bold';
+    font-size: 5.0rem;
+    font-weight: bold;
+}
+
+.left-container .credit {
+    
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.left-container .credit a {
+
+    color: white;
+}
+
+.left-container .credit a:hover {
+
+    color: rgb(0, 46, 196);
+}
+
+.right-container {
+    
+    flex-shrink: 1;
+
+    height: 100%;
+    
+    margin-left: 500px;
+    padding: 20px 40px;
+
+    background-color: rgb(255, 255, 255);
+}
+
+.form-into {
+    max-width: 1000px;
+
+    font-size: 1.4rem;
+
+    margin-bottom: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-container {
+
+    max-width: 600px;
+    
+    margin-left: 80px;
+    padding: 80px 10px 10px 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    background-image: url("./images/Background/Pine-Tree-Background-Blank-Page-Stationery.webp");
+    background-size: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.904);
+}
+
+form {
+    
+    max-width: 600px;
+}
+
+input[type=text],
+input[type=number],
+input[type=email],
+input[type=password],
+select {
+
+  width: 100%;
+
+  margin: 8px 0;
+  padding: 12px;
+  
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type=submit] {
+
+    cursor: pointer;
+
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    max-width: 200px;
+    width: 100%;
+    padding-block: 10px;
+    
+    background-color: #596D48;
+    border: none;
+    border-radius: 4px;
+}
+
+.form-row{
+
+    margin-top: 10px;
+
+    display: flex;
+    gap: 10px;
+}
+
+.form-collom {
+
+    display: flex;
+    flex-direction: column;
+}
+
+.submit-btn{
+    
+    margin-top: 10px;
+}
